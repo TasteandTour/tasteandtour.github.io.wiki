@@ -10,6 +10,7 @@
 
 ## **_Discover Jamaica with us!_**
 _Food, Culture, Sightseeing, and adventures_
+
 **Book your Tour**
 
 
