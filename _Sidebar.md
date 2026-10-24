@@ -1,5 +1,5 @@
-                                              # **_Taste and Tour JA_**
-                                         Your Jamaican Experience Starts Here
+                                               # **_Taste and Tour JA_**
+                                         # Your Jamaican Experience Starts Here
 
 * Home
 * Sightseeing Tours
