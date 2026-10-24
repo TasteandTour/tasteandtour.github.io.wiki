@@ -1,4 +1,4 @@
-Welcome to the tasteandtour.github.io wiki!
+Welcome to the Taste and Tour JA
 
 Taste & Tour JA is a Jamaican food and tourism business specializing in culinary experiences and sightseeing tours. The business is dedicated to showcasing Jamaica's culinary traditions, cultural heritage, natural attractions and local destinations to both residents and visitors alike.
 
@@ -16,7 +16,14 @@ Food experiences that introduces customers to traditional Jamaican dishes, local
 Sightseeing experiences focus on exploring Jamaica destinations, attractions, and scenic locations. Customers get the choice to choose touring sights including beaches, natural attractions, Rivers, local communities etc.
 
 **_Mission_** 
-Taste & Tour aims to connect people with Jamaica through its food, destinations, culture, and hospitality. Its approach combines culinary discovery with sightseeing to provide a comprehensive experience of the island.
+Taste & Tour aims to connect people with Jamaica through its food, destinations, culture, and hospitality. Its approach combines culinary discovery with sightseeing to provide a comprehensive experience of the island. 
+
+**_Contact Information_**
+
+**_Telephone/Whatsapp_**: 1-239-302-8531 or 1-876-363-1721
+**_Email_**: tasteandtourja@gmail.com
+**_Location_**: Montego Bay, Jamaica
+
 
 <img width="500" height="500" alt="Taste   Tour JA Tropical Emblem" src="https://github.com/user-attachments/assets/28e7e6e5-f810-495e-a793-8a701c6cf59c" />
 
